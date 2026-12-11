@@ -145,3 +145,4 @@
 [2026-12-07T16:48:44] fix: resolve edge case in validation logic
 [2026-12-07T10:55:00] chore: clean up unused imports
 [2026-12-09T10:40:24] docs: clarify usage examples
+[2026-12-11T09:58:46] refactor: improve error handling
