@@ -154,3 +154,4 @@
 [2026-12-16T12:12:04] test: add unit tests for utils
 [2026-12-16T11:17:50] feat: implement caching layer
 [2026-12-16T12:50:00] refactor: extract helper functions
+[2026-12-17T11:42:58] refactor: extract helper functions
