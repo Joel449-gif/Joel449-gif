@@ -157,3 +157,4 @@
 [2026-12-17T11:42:58] refactor: extract helper functions
 [2026-12-18T14:57:36] refactor: extract helper functions
 [2026-12-18T11:57:11] style: format code consistently
+[2026-12-18T14:17:53] chore: update dependencies
