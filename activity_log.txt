@@ -171,3 +171,4 @@
 [2026-12-28T16:54:55] chore: clean up unused imports
 [2026-12-28T15:17:07] fix: resolve edge case in validation logic
 [2026-12-29T10:02:12] feat: add input sanitization
+[2026-12-29T09:01:21] chore: update dependencies
