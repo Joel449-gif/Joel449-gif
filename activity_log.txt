@@ -179,3 +179,4 @@
 [2026-12-31T12:39:38] fix: correct timestamp formatting
 [2027-01-01T13:12:58] fix: resolve race condition
 [2027-01-01T13:43:03] fix: handle null pointer exception
+[2027-01-01T16:51:37] docs: clarify usage examples
